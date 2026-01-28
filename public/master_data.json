@@ -1,0 +1,170 @@
+{
+  "terminal_config": {
+    "width": 1200,
+    "height": 600
+  },
+  "vessels": [
+    {
+      "id": "vessel_01",
+      "name": "MAERSK ALABAMA",
+      "position": { "x": 200, "z": 10 },
+      "dimensions": { "width": 600, "height": 70 },
+      "color": "#991b1b",
+      "containerBays": [
+        { "bay": 0, "row": 0, "tier": 0, "containerId": "V-001" },
+        { "bay": 0, "row": 1, "tier": 0, "containerId": "V-002" },
+        { "bay": 0, "row": 0, "tier": 1, "containerId": "V-003" },
+        { "bay": 1, "row": 0, "tier": 0, "containerId": "V-004" },
+        { "bay": 1, "row": 1, "tier": 0, "containerId": "V-005" },
+        { "bay": 1, "row": 0, "tier": 1, "containerId": "V-006" },
+        { "bay": 2, "row": 0, "tier": 0, "containerId": "V-007" },
+        { "bay": 2, "row": 1, "tier": 0, "containerId": "V-008" },
+        { "bay": 2, "row": 0, "tier": 1, "containerId": "V-009" },
+        { "bay": 3, "row": 0, "tier": 0, "containerId": "V-010" },
+        { "bay": 3, "row": 1, "tier": 0, "containerId": "V-011" },
+        { "bay": 3, "row": 0, "tier": 1, "containerId": "V-012" },
+        { "bay": 4, "row": 0, "tier": 0, "containerId": "V-013" },
+        { "bay": 4, "row": 1, "tier": 0, "containerId": "V-014" },
+        { "bay": 5, "row": 0, "tier": 0, "containerId": "V-015" },
+        { "bay": 5, "row": 1, "tier": 0, "containerId": "V-016" },
+        { "bay": 6, "row": 0, "tier": 0, "containerId": "V-017" },
+        { "bay": 6, "row": 1, "tier": 0, "containerId": "V-018" },
+        { "bay": 7, "row": 0, "tier": 0, "containerId": "V-019" },
+        { "bay": 7, "row": 1, "tier": 0, "containerId": "V-020" },
+        { "bay": 8, "row": 0, "tier": 0, "containerId": "V-021" },
+        { "bay": 8, "row": 1, "tier": 0, "containerId": "V-022" },
+        { "bay": 9, "row": 0, "tier": 0, "containerId": "V-023" },
+        { "bay": 9, "row": 1, "tier": 0, "containerId": "V-024" }
+      ]
+    }
+  ],
+  "quayCranes": [
+    {
+      "id": "qc_01",
+      "position": { "x": 300, "z": 90 },
+      "trolleyPosition": 50,
+      "hoistHeight": 100,
+      "spreaderState": "open",
+      "heldContainerId": null,
+      "operationPhase": "idle"
+    },
+    {
+      "id": "qc_02",
+      "position": { "x": 450, "z": 90 },
+      "trolleyPosition": 50,
+      "hoistHeight": 100,
+      "spreaderState": "open",
+      "heldContainerId": null,
+      "operationPhase": "idle"
+    },
+    {
+      "id": "qc_03",
+      "position": { "x": 600, "z": 90 },
+      "trolleyPosition": 50,
+      "hoistHeight": 100,
+      "spreaderState": "open",
+      "heldContainerId": null,
+      "operationPhase": "idle"
+    }
+  ],
+  "yards": {
+    "yard_A": {
+      "id": "yard_A",
+      "name": "BLOCK A (Exchange)",
+      "basePosition": [150, 130],
+      "config": { "bayCount": 60, "rowCount": 4, "tierCount": 1, "laneSide": "top" },
+      "craneState": {
+        "railPositionX": 50,
+        "trolleyPositionZ": 50,
+        "spreaderPositionY": 100,
+        "spreaderState": "open",
+        "heldContainerId": null,
+        "operationPhase": "idle"
+      },
+      "visible": true
+    },
+    "yard_B1": {
+      "id": "yard_B1",
+      "name": "BLOCK B1 (Storage)",
+      "basePosition": [150, 220],
+      "config": { "bayCount": 60, "rowCount": 6, "tierCount": 5, "laneSide": "right" },
+      "craneState": {
+        "railPositionX": 150,
+        "trolleyPositionZ": 50,
+        "spreaderPositionY": 100,
+        "spreaderState": "open",
+        "heldContainerId": null,
+        "operationPhase": "idle"
+      },
+      "visible": true
+    },
+    "yard_C": {
+      "id": "yard_C",
+      "name": "BLOCK C (Reefer)",
+      "basePosition": [150, 320],
+      "config": { "bayCount": 60, "rowCount": 4, "tierCount": 3, "laneSide": "right" },
+      "craneState": {
+        "railPositionX": 300,
+        "trolleyPositionZ": 50,
+        "spreaderPositionY": 100,
+        "spreaderState": "open",
+        "heldContainerId": null,
+        "operationPhase": "idle"
+      },
+      "visible": true
+    },
+    "yard_D": {
+      "id": "yard_D",
+      "name": "BLOCK D (Gate)",
+      "basePosition": [150, 410],
+      "config": { "bayCount": 60, "rowCount": 4, "tierCount": 1, "laneSide": "bottom" },
+      "craneState": {
+        "railPositionX": 0,
+        "trolleyPositionZ": 50,
+        "spreaderPositionY": 100,
+        "spreaderState": "open",
+        "heldContainerId": null,
+        "operationPhase": "idle"
+      },
+      "visible": true
+    }
+  },
+  "pathLines": [
+    { "id": "road_quay", "start": { "x": 100, "z": 100 }, "end": { "x": 1100, "z": 100 }, "visible": true },
+    { "id": "road_A_top", "start": { "x": 100, "z": 120 }, "end": { "x": 1100, "z": 120 }, "visible": true },
+    { "id": "road_mid_1", "start": { "x": 100, "z": 200 }, "end": { "x": 1100, "z": 200 }, "visible": true },
+    { "id": "road_mid_2", "start": { "x": 100, "z": 300 }, "end": { "x": 1100, "z": 300 }, "visible": true },
+    { "id": "road_mid_3", "start": { "x": 100, "z": 390 }, "end": { "x": 1100, "z": 390 }, "visible": true },
+    { "id": "road_bottom", "start": { "x": 100, "z": 480 }, "end": { "x": 1100, "z": 480 }, "visible": true },
+
+    { "id": "vert_left", "start": { "x": 120, "z": 100 }, "end": { "x": 120, "z": 480 }, "visible": true },
+    { "id": "vert_mid", "start": { "x": 600, "z": 100 }, "end": { "x": 600, "z": 480 }, "visible": true },
+    { "id": "vert_right", "start": { "x": 1000, "z": 100 }, "end": { "x": 1000, "z": 480 }, "visible": true }
+  ],
+  "pathCurves": [
+    {
+      "id": "curve_quay_to_A",
+      "fromLineId": "vert_left",
+      "toLineId": "road_A_top",
+      "controlPoint": { "x": 135, "z": 110 }
+    },
+    {
+      "id": "curve_quay_to_mid1",
+      "fromLineId": "vert_left",
+      "toLineId": "road_mid_1",
+      "controlPoint": { "x": 135, "z": 150 }
+    },
+    {
+      "id": "curve_quay_to_mid2",
+      "fromLineId": "vert_mid",
+      "toLineId": "road_mid_2",
+      "controlPoint": { "x": 615, "z": 200 }
+    },
+    {
+      "id": "curve_quay_to_bottom",
+      "fromLineId": "vert_right",
+      "toLineId": "road_bottom",
+      "controlPoint": { "x": 1015, "z": 400 }
+    }
+  ]
+}

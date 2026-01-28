@@ -1,0 +1,23 @@
+{
+  "map": {
+    "width": 1000,
+    "height": 600
+  },
+  "blocks": [
+    { "id": "A", "x": 150, "y": 100, "width": 120, "height": 200, "color": "bg-blue-900" },
+    { "id": "B", "x": 350, "y": 100, "width": 120, "height": 200, "color": "bg-blue-800" },
+    { "id": "C", "x": 550, "y": 100, "width": 120, "height": 200, "color": "bg-blue-700" },
+    { "id": "D", "x": 150, "y": 350, "width": 120, "height": 200, "color": "bg-teal-900" },
+    { "id": "E", "x": 350, "y": 350, "width": 120, "height": 200, "color": "bg-teal-800" },
+    { "id": "F", "x": 550, "y": 350, "width": 120, "height": 200, "color": "bg-teal-700" }
+  ],
+  "trucks": [
+    { "id": "T1", "start_x": 50, "start_y": 50, "color": "red" },
+    { "id": "T2", "start_x": 50, "start_y": 150, "color": "yellow" },
+    { "id": "T3", "start_x": 50, "start_y": 250, "color": "green" }
+  ],
+  "cranes": [
+    { "id": "QC1", "x": 20, "y": 300, "type": "Quay" },
+    { "id": "RTG-A", "x": 210, "y": 200, "type": "RTG" }
+  ]
+}

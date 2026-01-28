@@ -1,0 +1,122 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Configuration {
+  id              String   @id @default(cuid())
+  name            String
+  description     String?
+  terminalWidth   Int      @default(1200)
+  terminalHeight  Int      @default(600)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  isActive        Boolean  @default(false)
+
+  yards           Yard[]
+  quayCranes      QuayCrane[]
+  vessels         Vessel[]
+  pathLines       PathLine[]
+  pathCurves      PathCurve[]
+  containers      Container[]
+  events          SimulationEvent[]
+}
+
+model Yard {
+  id              String   @id @default(cuid())
+  yardId          String   // e.g., "yard_A"
+  name            String
+  basePositionX   Float
+  basePositionZ   Float
+  bayCount        Int
+  rowCount        Int
+  tierCount       Int
+  laneSide        String   // "top" | "right" | "bottom" | "left"
+  visible         Boolean  @default(true)
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}
+
+model QuayCrane {
+  id              String  @id @default(cuid())
+  craneId         String
+  positionX       Float
+  positionZ       Float
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}
+
+model Vessel {
+  id              String  @id @default(cuid())
+  vesselId        String
+  name            String
+  positionX       Float
+  positionZ       Float
+  width           Float
+  height          Float
+  color           String
+  containerBays   Json    // Array of container bay definitions
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}
+
+model PathLine {
+  id              String  @id @default(cuid())
+  lineId          String
+  startX          Float
+  startZ          Float
+  endX            Float
+  endZ            Float
+  visible         Boolean @default(true)
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}
+
+model PathCurve {
+  id              String  @id @default(cuid())
+  curveId         String
+  fromLineId      String
+  toLineId        String
+  controlPointX   Float
+  controlPointZ   Float
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}
+
+model Container {
+  id              String  @id @default(cuid())
+  containerId     String
+  yardId          String
+  bay             Int
+  row             Int
+  tier            Int
+  variant         String  // "orange" | "blue" | "red"
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}
+
+model SimulationEvent {
+  id              String   @id @default(cuid())
+  eventType       String   // TRUCK_SPAWN, CRANE_START, etc.
+  timestamp       DateTime @default(now())
+  simTime         Float
+  payload         Json
+  decision        Json?    // Response from algorithm
+
+  configurationId String
+  configuration   Configuration @relation(fields: [configurationId], references: [id], onDelete: Cascade)
+}

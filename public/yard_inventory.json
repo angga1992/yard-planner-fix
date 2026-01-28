@@ -1,0 +1,8 @@
+[
+  { "id": "CONT-A-01", "yardId": "yard_A", "bay": 2, "row": 1, "tier": 1, "variant": "orange" },
+  { "id": "CONT-A-02", "yardId": "yard_A", "bay": 2, "row": 2, "tier": 1, "variant": "orange" },
+  { "id": "CONT-B1-01", "yardId": "yard_B1", "bay": 10, "row": 2, "tier": 1, "variant": "red" },
+  { "id": "CONT-B1-02", "yardId": "yard_B1", "bay": 10, "row": 2, "tier": 2, "variant": "blue" },
+  { "id": "CONT-C-01", "yardId": "yard_C", "bay": 5, "row": 3, "tier": 1, "variant": "blue" },
+  { "id": "CONT-D-01", "yardId": "yard_D", "bay": 15, "row": 1, "tier": 1, "variant": "red" }
+]

@@ -1,0 +1,13 @@
+{
+  "plan_id": "PLAN-DEMO-001",
+  "allocations": {
+    "CONT-01": { "block": "A", "row": 1, "tier": 1, "type": "Dry" },
+    "CONT-02": { "block": "A", "row": 1, "tier": 2, "type": "Dry" },
+    "CONT-03": { "block": "B", "row": 3, "tier": 1, "type": "Reefer" },
+    "CONT-04": { "block": "C", "row": 2, "tier": 1, "type": "Hazard" },
+    "CONT-05": { "block": "A", "row": 2, "tier": 1, "type": "Dry" },
+    "CONT-06": { "block": "B", "row": 3, "tier": 2, "type": "Reefer" },
+    "CONT-07": { "block": "A", "row": 1, "tier": 3, "type": "Dry" },
+    "CONT-08": { "block": "C", "row": 2, "tier": 2, "type": "Hazard" }
+  }
+}

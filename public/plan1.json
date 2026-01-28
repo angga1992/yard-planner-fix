@@ -1,0 +1,145 @@
+{
+  "total_plans": 20,
+  "plans": [
+    {
+      "plan_id": "plan_001",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-001", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_A", "bay": 5, "row": 1, "tier": 0 },
+      "priority": 3
+    },
+    {
+      "plan_id": "plan_002",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-002", "variant": "blue", "type": "reefer" },
+      "destination": { "yardId": "yard_C", "bay": 12, "row": 2, "tier": 0 },
+      "priority": 2
+    },
+    {
+      "plan_id": "plan_003",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-003", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_B1", "bay": 20, "row": 3, "tier": 0 },
+      "priority": 4
+    },
+    {
+      "plan_id": "plan_004",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-004", "variant": "red", "type": "hazard" },
+      "destination": { "yardId": "yard_B1", "bay": 35, "row": 1, "tier": 0 },
+      "priority": 1
+    },
+    {
+      "plan_id": "plan_005",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-005", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_D", "bay": 8, "row": 2, "tier": 0 },
+      "priority": 3
+    },
+    {
+      "plan_id": "plan_006",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-006", "variant": "blue", "type": "reefer" },
+      "destination": { "yardId": "yard_C", "bay": 25, "row": 1, "tier": 0 },
+      "priority": 2
+    },
+    {
+      "plan_id": "plan_007",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-007", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_A", "bay": 18, "row": 3, "tier": 0 },
+      "priority": 5
+    },
+    {
+      "plan_id": "plan_008",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-008", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_B1", "bay": 42, "row": 2, "tier": 0 },
+      "priority": 3
+    },
+    {
+      "plan_id": "plan_009",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-009", "variant": "red", "type": "hazard" },
+      "destination": { "yardId": "yard_B1", "bay": 50, "row": 4, "tier": 0 },
+      "priority": 1
+    },
+    {
+      "plan_id": "plan_010",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-010", "variant": "blue", "type": "reefer" },
+      "destination": { "yardId": "yard_C", "bay": 38, "row": 0, "tier": 0 },
+      "priority": 2
+    },
+    {
+      "plan_id": "plan_011",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-011", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_D", "bay": 22, "row": 1, "tier": 0 },
+      "priority": 4
+    },
+    {
+      "plan_id": "plan_012",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-012", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_A", "bay": 30, "row": 2, "tier": 0 },
+      "priority": 3
+    },
+    {
+      "plan_id": "plan_013",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-013", "variant": "blue", "type": "reefer" },
+      "destination": { "yardId": "yard_C", "bay": 45, "row": 3, "tier": 0 },
+      "priority": 2
+    },
+    {
+      "plan_id": "plan_014",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-014", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_B1", "bay": 15, "row": 5, "tier": 0 },
+      "priority": 4
+    },
+    {
+      "plan_id": "plan_015",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-015", "variant": "red", "type": "hazard" },
+      "destination": { "yardId": "yard_B1", "bay": 28, "row": 0, "tier": 0 },
+      "priority": 1
+    },
+    {
+      "plan_id": "plan_016",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-016", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_D", "bay": 35, "row": 3, "tier": 0 },
+      "priority": 3
+    },
+    {
+      "plan_id": "plan_017",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-017", "variant": "blue", "type": "reefer" },
+      "destination": { "yardId": "yard_C", "bay": 52, "row": 1, "tier": 0 },
+      "priority": 2
+    },
+    {
+      "plan_id": "plan_018",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-018", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_A", "bay": 45, "row": 0, "tier": 0 },
+      "priority": 5
+    },
+    {
+      "plan_id": "plan_019",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-019", "variant": "orange", "type": "dry" },
+      "destination": { "yardId": "yard_B1", "bay": 55, "row": 2, "tier": 0 },
+      "priority": 3
+    },
+    {
+      "plan_id": "plan_020",
+      "action": "DISCHARGE",
+      "container": { "id": "PLAN-020", "variant": "red", "type": "hazard" },
+      "destination": { "yardId": "yard_B1", "bay": 10, "row": 1, "tier": 0 },
+      "priority": 1
+    }
+  ]
+}
